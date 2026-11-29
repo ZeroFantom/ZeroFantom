@@ -25,19 +25,19 @@ MysticEgo вырос из задачи администрирования пар
 
 [Репозиторий](https://github.com/ZeroFantom/MysticEgo) · [Orchestra](https://orchestra.isdarkline.ru/) · [История релизов](https://github.com/ZeroFantom/MysticEgo/releases)
 
-## Командные проекты и Open Source
+## Командные проекты и открытый код
 
 | Проект | Мой вклад и контекст |
 | --- | --- |
-| [Topaz](https://github.com/CodeTheCatsHack/Topaz) | Team Lead и Full Stack в командном хакатон-проекте для обработки измерений мобильной связи. C#, Blazor, Excel, EF Core, Docker. |
+| [Topaz](https://github.com/CodeTheCatsHack/Topaz) | Руководил командой и участвовал в клиентской и серверной разработке в командном хакатон-проекте для обработки измерений мобильной связи. C#, Blazor, Excel, EF Core, Docker. |
 | [Amber](https://github.com/CodeTheCatsHack/Amber) | Участие в командном хакатон-проекте по спутниковому мониторингу. ASP.NET Core, SignalR, орбитальные данные и карты. |
 | [VkNet](https://github.com/vknet/vk/pull/1258) | Принятый вклад в .NET-библиотеку VK API. Согласовал параметры и перегрузки синхронного и асинхронного удаления сообщений. |
-| [LabWork](https://github.com/ZeroFantom/LabWork) | Учебный проект поиска файлов и дубликатов на C#. |
+| [FileFinder-Lab](https://github.com/ZeroFantom/FileFinder-Lab) | Учебный проект поиска файлов и дубликатов на C#. |
 | [Avalonia.GIF](https://github.com/ZeroFantom/Avalonia.GIF) | Экспериментальный форк библиотеки GIF для Avalonia. [Оригинал](https://github.com/AvaloniaUI/Avalonia.GIF) |
 
 ## Инженерный стек
 
-- **Backend** – C#, .NET, ASP.NET Core, REST, SignalR, EF Core.
+- **Серверная разработка** – C#, .NET, ASP.NET Core, REST, SignalR, EF Core.
 - **Данные и инфраструктура** – SQLite, PostgreSQL, Docker, systemd, SSH и GitHub Actions.
 - **Клиенты** – TypeScript, React, Electron, Blazor, Windows и Linux.
 - **Станции и периферия** – OpenRGB, Logitech G HUB SDK, проверка устройств, запись и воспроизведение разрешённых действий.
@@ -51,6 +51,3 @@ MysticEgo вырос из задачи администрирования пар
 
 </details>
 
----
-
-**EN** · I build C#/.NET systems for workstation management and infrastructure automation. My main project, MysticEgo, connects workstation agents, site servers and a central control plane. I also work on desktop clients, local AI assistants and role-based tools. I led and contributed full stack work to the CodeTheCats Topaz hackathon project and contributed to VkNet.
