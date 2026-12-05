@@ -2,36 +2,34 @@
 
 # Дмитрий · ZeroFantom
 
-**C# / .NET · распределённые системы · автоматизация рабочих станций**
+**Разработчик C# и .NET. Инфраструктура компьютерных площадок, настольные приложения и инструменты для операторов.**
 
-Разрабатываю инструменты, которые связывают рабочие станции, локальные сети, серверы и персональных ассистентов. Основал студию **DarkLie-Zero** и участвую в командных проектах **CodeTheCats**.
-
-[Портфолио](https://orchestra.isdarkline.ru/developer) · [DarkLie-Zero](https://github.com/DarkLie-Zero) · [CodeTheCats](https://github.com/CodeTheCatsHack)
+[Портфолио](https://orchestra.isdarkline.ru/developer) · [Студия DarkLie-Zero](https://github.com/DarkLie-Zero) · [Команда CodeTheCats](https://github.com/CodeTheCatsHack)
 
 </div>
 
-## MysticEgo
+## Что я разрабатываю
 
-[![Orchestra · MysticEgo](https://raw.githubusercontent.com/ZeroFantom/MysticEgo/main/frontend/scripts/social-art/orchestra.png)](https://github.com/ZeroFantom/MysticEgo)
+В компьютерном клубе администратору важно быстро понять, у какого ПК пропала связь, какой профиль на нём действует и прошло ли обновление. Из этой задачи вырос **MysticEgo**. Я проектирую серверные API, агент рабочей станции, веб-панели и настольные клиенты. Основал студию DarkLie-Zero и участвую в командных хакатонных проектах CodeTheCats.
 
-MysticEgo вырос из задачи администрирования парка компьютеров в игровом клубе. Каждый Agent работает на отдельной станции, Local управляет площадкой, Global объединяет площадки, а Orchestra даёт центральный обзор и инструменты обслуживания. Параллельно развиваю личный клиент с ассистентом, VRM и интерфейсом игрового мира.
+[![Панель Orchestra в MysticEgo](https://raw.githubusercontent.com/ZeroFantom/MysticEgo/main/frontend/scripts/social-art/orchestra.png)](https://github.com/ZeroFantom/MysticEgo)
 
-Сейчас готовлю платформу для Ether and Chaos. Для каждого сервиса сверяю REST и MCP с реально доступными операциями и правами пользователя. Для событий проверяю доставку через SignalR, восстановление соединения и Long Polling. До разработки игры планирую проверить развёртывание с чистой машины, восстановление после сбоя и работу VRM с локальным и облачным ИИ. [Задачи платформы](https://github.com/ZeroFantom/MysticEgo/issues/213)
-
-| Направление | Что разрабатываю |
+| Задача | Как устроено в MysticEgo |
 | --- | --- |
-| Управление инфраструктурой | Реестр устройств, подключение станций, диагностика, журналирование и топология. |
-| Desktop и автоматизация | Клиенты на Electron, обновление установщиков, разрешённые действия через MCP. |
-| Безопасность и данные | Авторизация ASP.NET Core, роли, область действий, проверка SHA-256 артефактов, SQLite и PostgreSQL. |
-| Личное пространство | Ассистенты с локальными моделями, VRM, чат и интерфейсы для веба и Android Preview. |
+| Увидеть состояние площадки | Agent сообщает о станции, Local объединяет машины площадки, Global связывает площадки. В Orchestra оператор видит состояние системы и ход обслуживания. |
+| Развернуть и обновить клиенты | CloudDesk сопровождает установку. Для Agent, Local и Audit есть настольные приложения под Windows и Linux. Поддерживаемые пакеты публикуются вместе с выпуском. |
+| Подключить ассистента к реальным действиям | Сопоставляю REST и MCP с правами пользователя. Для событий проверяю SignalR, Long Polling и восстановление после потери связи. |
+| Связать устройства и личное пространство | Audit объединяет профиль, коллектив и ассистента. Развиваю работу с локальными моделями, VRM и Android-клиентом. |
 
-[Репозиторий](https://github.com/ZeroFantom/MysticEgo) · [Orchestra](https://orchestra.isdarkline.ru/) · [История релизов](https://github.com/ZeroFantom/MysticEgo/releases)
+Сейчас готовлю платформу для **Ether and Chaos**. В приоритете приёмка развёртывания с чистой машины, восстановление после сбоя и сквозные проверки на физических клиентах.
+
+[Исходный код и запуск](https://github.com/ZeroFantom/MysticEgo) · [Карта компонентов](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/project-map.md) · [Дорожная карта](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/development-roadmap.md) · [Готовые сборки](https://github.com/ZeroFantom/MysticEgo/releases)
 
 ## Командные проекты и открытый код
 
 | Проект | Мой вклад и контекст |
 | --- | --- |
-| [Topaz](https://github.com/CodeTheCatsHack/Topaz) | Руководил командой и участвовал в клиентской и серверной разработке в командном хакатон-проекте для обработки измерений мобильной связи. C#, Blazor, Excel, EF Core, Docker. |
+| [Topaz](https://github.com/CodeTheCatsHack/Topaz) | Руководил командой и разрабатывал клиентскую и серверную части прототипа для обработки измерений мобильной связи. C#, Blazor, Excel, EF Core, Docker. |
 | [Amber](https://github.com/CodeTheCatsHack/Amber) | Участие в командном хакатон-проекте по спутниковому мониторингу. ASP.NET Core, SignalR, орбитальные данные и карты. |
 | [VkNet](https://github.com/vknet/vk/pull/1258) | Принятый вклад в .NET-библиотеку VK API. Согласовал параметры и перегрузки синхронного и асинхронного удаления сообщений. |
 | [FileFinder-Lab](https://github.com/ZeroFantom/FileFinder-Lab) | Учебный проект поиска файлов и дубликатов на C#. |
@@ -53,3 +51,4 @@ MysticEgo вырос из задачи администрирования пар
 
 </details>
 
+[Условия использования материалов профиля](LICENSE.md)
