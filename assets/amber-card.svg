@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="226" viewBox="0 0 480 226" role="img" aria-labelledby="t d">
+<title id="t">Amber — satellite visualization prototype</title><desc id="d">Team hackathon prototype: satellite data, map markers, and real-time communication.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#26201d"/><stop offset="1" stop-color="#121527"/></linearGradient><radialGradient id="planet"><stop stop-color="#667e9f"/><stop offset="1" stop-color="#28384d"/></radialGradient></defs>
+<rect x="1" y="1" width="478" height="224" rx="14" fill="url(#bg)" stroke="#87714e"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="20" y="28" fill="#ebc47e" font-size="10" font-weight="700" letter-spacing="1.7">HACKATHON / TEAM PROJECT</text>
+<text x="20" y="66" fill="#fff4e3" font-size="29" font-weight="700">Amber</text>
+<text x="20" y="87" fill="#edc989" font-size="11" font-weight="700">TEAM COLLABORATION</text>
+<text x="20" y="115" fill="#e1d8cc" font-size="13">Satellite data &amp; maps</text>
+<text x="20" y="137" fill="#c6baa9" font-size="11.5">Visualisation · markers · prototype</text>
+<text x="20" y="194" fill="#cabbab" font-size="11">ASP.NET Core · SignalR</text>
+<g transform="translate(369 111)">
+<circle r="52" fill="url(#planet)" stroke="#7186ab"/>
+<ellipse rx="23" ry="52" fill="none" stroke="#90a5ba" stroke-opacity=".46"/><ellipse rx="43" ry="52" fill="none" stroke="#90a5ba" stroke-opacity=".32"/>
+<path d="M-46 -25 Q0 -42 46 -25 M-52 0h104 M-46 25 Q0 42 46 25" stroke="#90a5ba" stroke-opacity=".46" fill="none"/>
+<ellipse rx="86" ry="26" transform="rotate(-32)" stroke="#edba6d" stroke-width="1.6" fill="none"/>
+<ellipse rx="81" ry="36" transform="rotate(32)" stroke="#6b9ca1" stroke-dasharray="4 5" fill="none"/>
+<g transform="translate(72 -43) rotate(-32)"><rect x="-7" y="-6" width="14" height="12" rx="2" fill="#e7c78e"/><rect x="-24" y="-5" width="13" height="10" rx="1" fill="#7595ae"/><rect x="11" y="-5" width="13" height="10" rx="1" fill="#7595ae"/></g>
+<circle cx="-24" cy="-13" r="4" fill="#f3ce88"/><circle cx="18" cy="17" r="4" fill="#84c9c4"/>
+</g></g></svg>
