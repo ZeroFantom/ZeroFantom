@@ -39,12 +39,13 @@
 | **[MysticEgo](https://github.com/ZeroFantom/MysticEgo)** · Экосистема | Auth и распределённые сервисы, Orchestra, Audit, Agent, Local, Global и CloudDesk, web / desktop / Android, подключение моделей ИИ и MCP. [Релизы](https://github.com/ZeroFantom/MysticEgo/releases) · [Архитектура](https://github.com/ZeroFantom/MysticEgo/blob/main/docs/project-map.md) |
 | **[Ether and Chaos](https://orchestra.isdarkline.ru/game)** · Игровое видение | Собственная вселенная, новелла, механики прогрессии, уникальные роли, живой мир, NPC с памятью и динамические события. Долгосрочный проект, не выпущенная MMO. |
 | **[F5 DeviceOps](https://github.com/ZeroFantom/F5-DeviceOps)** · Практическая автоматизация | Управление парком ПК: сервер, Windows-агент и служба, диагностика, актуальные состояния, очередь команд, развёртывание и обновления, административная веб-панель. [Релизы](https://github.com/ZeroFantom/F5-DeviceOps/releases) |
-| **[FileFinder Lab](https://github.com/ZeroFantom/FileFinder-Lab)** · Утилиты | Кроссплатформенное исследование поиска файлов, фильтрации и обнаружения дубликатов на C# / Avalonia. |
 
 [![MysticEgo Orchestra — атмосферная анимация концепта платформы](assets/orchestra-animated.svg)](https://github.com/ZeroFantom/MysticEgo)
 
 <details>
 <summary><b>Другие направления и эксперименты</b></summary>
+
+- [FileFinder Lab](https://github.com/ZeroFantom/FileFinder-Lab) — исследовательская утилита поиска файлов и обнаружения дубликатов на C# / Avalonia.
 
 - [Web Frontend Practice](https://github.com/ZeroFantom/Web-Frontend-Practice) — учебные работы по HTML, CSS, JavaScript и jQuery; сохранены особенности ранних упражнений.
 - [Night Sky WebGL](https://github.com/ZeroFantom/Night-Sky-WebGL) — эксперимент с процедурной анимацией и визуальными эффектами Three.js / React.
