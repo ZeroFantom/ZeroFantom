@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="ZeroFantom / DarkLie:Zero — Software, Systems, Worlds">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero.svg">
+  <img src="assets/profile-hero-animated.webp" width="100%" alt="ZeroFantom / DarkLie:Zero — Software, Systems, Worlds">
+</picture>
+
+<br>
 
 # Дмитрий · ZeroFantom
 
@@ -26,7 +31,16 @@
 
 **MysticEgo** вырос из поиска ответа на этот вопрос. В основе — сайт, мобильное приложение и настольный помощник, единая цифровая идентичность, синхронизация реального и виртуального пользователя. Отдельный ИИ-компаньон Ego должен сопровождать человека вне игры и в цифровом пространстве, а его личный аватар остаётся независимым от ассистента.
 
-<img src="assets/ecosystem.svg" alt="Концепция: человек, MysticEgo и Ether and Chaos связаны; Ego — отдельный ИИ-помощник" width="100%">
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ecosystem.svg">
+    <img src="assets/ecosystem-animated.webp" alt="Концепция: человек, MysticEgo и Ether and Chaos связаны; Ego — отдельный ИИ-помощник" width="100%">
+  </picture>
+</p>
+
+<br>
 
 Эта схема описывает **цель**, а не уже реализованный полноценный виртуальный мир. Сейчас я развиваю платформу и её технический фундамент: аутентификацию, устройства, коммуникации, ассистентов и клиенты.
 
@@ -40,7 +54,18 @@
 | **[Ether and Chaos](https://orchestra.isdarkline.ru/game)** · Игровое видение | Собственная вселенная, новелла, механики прогрессии, уникальные роли, живой мир, NPC с памятью и динамические события. Долгосрочный проект, не выпущенная MMO. |
 | **[F5 DeviceOps](https://github.com/ZeroFantom/F5-DeviceOps)** · Практическая автоматизация | Управление парком ПК: сервер, Windows-агент и служба, диагностика, актуальные состояния, очередь команд, развёртывание и обновления, административная веб-панель. [Релизы](https://github.com/ZeroFantom/F5-DeviceOps/releases) |
 
-[![MysticEgo Orchestra — атмосферная анимация концепта платформы](assets/orchestra-animated.svg)](https://github.com/ZeroFantom/MysticEgo)
+<br>
+
+<p align="center">
+  <a href="https://github.com/ZeroFantom/MysticEgo">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ZeroFantom/MysticEgo/main/frontend/scripts/social-art/orchestra.png">
+      <img src="assets/orchestra-motion.webp" width="94%" alt="MysticEgo Orchestra — атмосферная анимация концепта платформы">
+    </picture>
+  </a>
+</p>
+
+<br>
 
 <details>
 <summary><b>Другие направления и эксперименты</b></summary>
@@ -64,7 +89,13 @@
 
 Главная специализация — backend и взаимодействие компонентов. Остальные технологии использую там, где они подходят задаче.
 
+<br>
+
+<p align="center">
 <img src="assets/stack.svg" alt="Стек: C#/.NET, ASP.NET Core, EF Core, React, TypeScript, Electron, Android, SQL, Docker, Git, CI, Unity и языки экспериментов" width="100%">
+</p>
+
+<br>
 
 <details>
 <summary><b>Подробный стек и инструменты</b></summary>
@@ -95,10 +126,15 @@
 
 ## 06 / Командные разработки и вклад в сообщества
 
-<div align="center">
-  <a href="https://github.com/CodeTheCatsHack/Topaz"><img src="assets/topaz-card.svg" width="48%" alt="Topaz — руководитель команды и full-stack разработчик"></a>
-  <a href="https://github.com/CodeTheCatsHack/Amber"><img src="assets/amber-card.svg" width="48%" alt="Amber — командный хакатонный прототип спутниковой визуализации"></a>
-</div>
+<br>
+
+<p align="center">
+  <a href="https://github.com/CodeTheCatsHack/Topaz"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/topaz-card.svg"><img src="assets/topaz-card-animated.webp" width="46%" alt="Topaz — руководитель команды и full-stack разработчик"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/CodeTheCatsHack/Amber"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/amber-card.svg"><img src="assets/amber-card-animated.webp" width="46%" alt="Amber — командный хакатонный прототип спутниковой визуализации"></picture></a>
+</p>
+
+<br>
 
 **[CodeTheCats](https://github.com/CodeTheCatsHack)** · В Topaz руководил командой и разрабатывал клиентскую и серверную части прототипа: импорт измерений из XLSX, работа с данными, фильтрация и отчёты. Amber — совместная работа над картами и визуализацией спутниковых данных. Оба проекта созданы командой, а не мной в одиночку.
 
@@ -112,12 +148,15 @@
 
 <sub>Публичные метрики и анимированный календарь, автоматически обновляются ежедневно.</sub>
 
+<br>
+
 <div align="center">
-  <img src="./github-metrics.svg" alt="Метрики активности GitHub" width="100%">
+  <img src="./github-metrics.svg" alt="Метрики активности GitHub" width="62%">
+  <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./github-snake.svg">
-    <img src="./github-snake.svg" alt="Анимированный календарь вкладов" width="100%">
+    <img src="./github-snake.svg" alt="Анимированный календарь вкладов" width="95%">
   </picture>
 </div>
 
