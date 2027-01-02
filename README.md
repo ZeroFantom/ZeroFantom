@@ -67,6 +67,17 @@
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/vampirefox-profile-guide.png">
+    <img src="assets/vampirefox-profile-guide.webp" width="100%" alt="VampireFox — мой VRM-аватар представляет MysticEgo, F5 DeviceOps и Ether and Chaos">
+  </picture>
+  <br>
+  <sub>VampireFox · мой цифровой аватар и проводник по трём главным направлениям</sub>
+</p>
+
+<br>
+
 <details>
 <summary><b>Другие направления и эксперименты</b></summary>
 
