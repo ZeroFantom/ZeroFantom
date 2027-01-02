@@ -146,12 +146,12 @@
 
 ## 07 / GitHub · активность
 
-<sub>Публичные метрики и анимированный календарь, автоматически обновляются ежедневно.</sub>
+<sub>Собственная компактная карта активности и анимированный календарь · данные, доступные GitHub API · обновляются ежедневно.</sub>
 
 <br>
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="Метрики активности GitHub" width="62%">
+  <img src="./assets/profile-activity.svg" alt="Публичные репозитории и карта активности GitHub: активные дни, серия, активные недели" width="94%">
   <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./github-snake-dark.svg">
