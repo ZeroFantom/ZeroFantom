@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="t d">
+<title id="t">MysticEgo: real and virtual identity</title><desc id="d">Concept: a person connects through MysticEgo with their virtual avatar and Ether and Chaos; Ego is a separate AI companion.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#151123"/><stop offset="1" stop-color="#0b1321"/></linearGradient><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse"><path d="M1 1L5 3 1 5" fill="none" stroke="#a894e3" stroke-width="1.2"/></marker></defs>
+<rect x="1" y="1" width="958" height="228" rx="14" fill="url(#b)" stroke="#403459"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="24" y="29" font-size="12" letter-spacing="2" fill="#b4a0e9">MYSTICEGO / CONCEPT</text>
+<g fill="#19182b" stroke="#514269"><rect x="24" y="55" width="235" height="78" rx="10"/><rect x="365" y="55" width="230" height="78" rx="10" stroke="#a58be7"/><rect x="701" y="55" width="235" height="78" rx="10" stroke="#458e88"/></g>
+<g fill="none" stroke="#a894e3" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)"><path d="M267 94h90"/><path d="M603 94h90"/><path d="M480 140v18"/></g>
+<g text-anchor="middle" fill="#f2edfc"><text x="141" y="85" font-size="19" font-weight="700">Real person</text><text x="480" y="85" font-size="20" font-weight="700">MysticEgo</text><text x="819" y="85" font-size="19" font-weight="700">Ether and Chaos</text></g>
+<g text-anchor="middle" font-size="12" fill="#c0b5d4"><text x="141" y="108">Devices · life · activity</text><text x="480" y="108">Identity · web · mobile · desktop</text><text x="819" y="108" fill="#a1ddce">Avatar · roles · living world</text></g>
+<rect x="365" y="163" width="230" height="45" rx="9" fill="#22192e" stroke="#916bbd"/><text text-anchor="middle" x="480" y="181" font-size="15" font-weight="700" fill="#f5eaff">Ego</text><text text-anchor="middle" x="480" y="197" font-size="11" fill="#c6b5e3">Independent AI companion</text>
+<text x="24" y="207" font-size="11" fill="#a9a0bb">Target architecture · not a claim of full implementation</text>
+</g></svg>
