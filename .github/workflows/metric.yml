@@ -1,57 +1,65 @@
-## Visit https://github.com/lowlighter/metrics#-documentation for full reference
-name: Metrics
+name: Profile visuals
 on:
-  # Schedule updates (each hour)
-  schedule: [{cron: "0 * * * *"}]
-  # Lines below let you run workflow manually and on each commit
+  schedule:
+    - cron: "35 2 * * *"
   workflow_dispatch:
-  push: {branches: ["master", "main"]}
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
+      # Pin the tested release. Repository GITHUB_TOKEN is sufficient for the
+      # public overview; avoid account-wide tokens and private-data plugins.
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
         with:
-          # Your GitHub token
-          # The following scopes are required:
-          #  - public_access (default scope)
-          # The following additional scopes may be required:
-          #  - read:org      (for organization related metrics)
-          #  - read:user     (for user related data)
-          #  - read:packages (for some packages related data)
-          #  - repo          (optional, if you want to include private repositories)
           token: ${{ secrets.GITHUB_TOKEN }}
-
-          # Options
           user: ZeroFantom
+          filename: github-metrics.svg
           template: classic
           base: header, activity, community, repositories, metadata
-          base_indepth: yes
+          base_indepth: no
           config_octicon: yes
           config_timezone: Europe/Moscow
-          plugin_achievements: yes
-          plugin_achievements_display: detailed
-          plugin_achievements_secrets: yes
-          plugin_achievements_threshold: C
-          plugin_activity: yes
-          plugin_activity_days: 14
-          plugin_activity_filter: all
-          plugin_activity_limit: 5
-          plugin_activity_load: 300
-          plugin_activity_visibility: all
-          plugin_fortune: yes
-          plugin_habits: yes
-          plugin_habits_charts_type: classic
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_from: 200
-          plugin_habits_languages_limit: 8
-          plugin_habits_languages_threshold: 0%
+          config_animations: yes
+          plugins_errors_fatal: yes
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_people: yes
-          plugin_people_limit: 24
-          plugin_people_size: 28
-          plugin_people_types: followers, following
+
+  contribution-snake:
+    needs: github-metrics
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ZeroFantom
+          outputs: |
+            github-snake.svg?palette=github-light&color_snake=#7959bf&color_dots=#ebedf0,#d8cdf5,#ad99df,#7960ba,#386d88
+            github-snake-dark.svg?palette=github-dark&color_snake=#c2a8ff&color_dots=#252136,#453761,#6d52a2,#a381eb,#74d8ca
+      - name: Save updated animation
+        run: |
+          set -e
+          test -s github-snake.svg
+          test -s github-snake-dark.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-snake.svg github-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Contribution images unchanged."
+            exit 0
+          fi
+          git commit -m "Update profile contribution animation [skip ci]"
+          git push origin HEAD:main
