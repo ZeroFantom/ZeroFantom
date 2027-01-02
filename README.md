@@ -92,14 +92,20 @@
 - Стараюсь автоматизировать типовые операции, сохраняя наблюдаемость, проверяемость выполнения и возможности восстановления.
 - В разработке ценю разумный выбор технологии под задачу, воспроизводимые сборки, тесты и понятную документацию.
 
-## 06 / Команда и open source
+## 06 / Командные разработки и вклад в сообщества
 
-| Работа | Контекст |
-| :--- | :--- |
-| **[Topaz](https://github.com/CodeTheCatsHack/Topaz)** | Командный хакатонный прототип анализа измерений мобильной связи. Руководство командой, full-stack разработка, C# / Blazor / EF Core, импорт XLSX. |
-| **[Amber](https://github.com/CodeTheCatsHack/Amber)** | Командный хакатонный проект исследования спутниковых данных и карт. ASP.NET Core, SignalR, визуализация. |
-| **[VkNet](https://github.com/vknet/vk/pull/1258)** | Принятый вклад в .NET-библиотеку VK API: параметры и перегрузки синхронного и асинхронного удаления сообщений. |
-| **[Avalonia.GIF](https://github.com/ZeroFantom/Avalonia.GIF)** | Экспериментальный форк [одноимённой библиотеки](https://github.com/AvaloniaUI/Avalonia.GIF). |
+<div align="center">
+  <a href="https://github.com/CodeTheCatsHack/Topaz"><img src="assets/topaz-card.svg" width="48%" alt="Topaz — руководитель команды и full-stack разработчик"></a>
+  <a href="https://github.com/CodeTheCatsHack/Amber"><img src="assets/amber-card.svg" width="48%" alt="Amber — командный хакатонный прототип спутниковой визуализации"></a>
+</div>
+
+**[CodeTheCats](https://github.com/CodeTheCatsHack)** · В Topaz руководил командой и разрабатывал клиентскую и серверную части прототипа: импорт измерений из XLSX, работа с данными, фильтрация и отчёты. Amber — совместная работа над картами и визуализацией спутниковых данных. Оба проекта созданы командой, а не мной в одиночку.
+
+### Вклад в открытые проекты
+
+- **[VkNet · принятый pull request](https://github.com/vknet/vk/pull/1258)** — согласовал параметры и перегрузки синхронного и асинхронного удаления сообщений в .NET-библиотеке VK API.
+- **[CaptchaGenerator](https://github.com/ZeroFantom/CaptchaGenerator)** — собственные изменения в форке .NET-библиотеки: варианты генерации символов и параметры случайности. Это эксперимент, а не доказанная криптографическая защита.
+- **[Avalonia.GIF](https://github.com/ZeroFantom/Avalonia.GIF)** — исследовательский форк [upstream-библиотеки](https://github.com/AvaloniaUI/Avalonia.GIF); изменения документации, не авторство исходного движка.
 
 ## 07 / GitHub · активность
 
