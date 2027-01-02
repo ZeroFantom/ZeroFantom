@@ -1,6 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
   <title id="title">ZeroFantom · DarkLie:Zero</title>
-  <desc id="desc">A violet portal between the physical and virtual worlds.</desc>
+  <desc id="desc">A violet portal between the physical and virtual worlds, with slow-moving orbits and a gently pulsing core.</desc>
+  <style>
+    .ring-a,.ring-b,.diamond,.core { transform-origin: 760px 125px; transform-box: view-box; }
+    .ring-a { animation: orbit-spin 50s linear infinite; }
+    .ring-b { animation: orbit-spin 34s linear infinite reverse; }
+    .diamond { animation: orbit-spin 32s linear infinite; }
+    .core { animation: core-pulse 4.8s ease-in-out infinite; }
+    .halo { animation: halo-pulse 4.8s ease-in-out infinite; }
+    .moving-dot { display: inline; }
+    .static-dot { display: none; }
+    @keyframes orbit-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes core-pulse { 0%,100% { transform: scale(1); opacity: .8; } 50% { transform: scale(1.2); opacity: 1; } }
+    @keyframes halo-pulse { 0%,100% { opacity: .76; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ring-a,.ring-b,.diamond,.core,.halo { animation: none !important; }
+      .moving-dot { display: none; }
+      .static-dot { display: inline; }
+    }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#110e21"/><stop offset="1" stop-color="#080c17"/></linearGradient>
     <radialGradient id="halo"><stop stop-color="#8d56e9" stop-opacity=".34"/><stop offset="1" stop-color="#7753bc" stop-opacity="0"/></radialGradient>
@@ -9,18 +27,28 @@
   </defs>
   <rect x="1" y="1" width="958" height="248" rx="18" fill="url(#bg)" stroke="#4a3b6b"/>
   <rect x="2" y="2" width="956" height="246" rx="17" fill="url(#grid)"/>
-  <ellipse cx="760" cy="125" rx="218" ry="122" fill="url(#halo)"/>
+  <ellipse class="halo" cx="760" cy="125" rx="218" ry="122" fill="url(#halo)"/>
   <g fill="none" stroke="#957acb" opacity=".58">
-    <circle cx="760" cy="125" r="95" stroke-dasharray="2 7"/>
-    <circle cx="760" cy="125" r="78" stroke-dasharray="82 14 48 11"/>
+    <circle class="ring-a" cx="760" cy="125" r="95" stroke-dasharray="2 7"/>
+    <circle class="ring-b" cx="760" cy="125" r="78" stroke-dasharray="82 14 48 11"/>
     <ellipse cx="760" cy="125" rx="160" ry="35" transform="rotate(-23 760 125)" stroke-opacity=".46"/>
     <ellipse cx="760" cy="125" rx="143" ry="42" transform="rotate(29 760 125)" stroke-opacity=".28"/>
   </g>
   <circle cx="760" cy="125" r="59" stroke="url(#portal)" stroke-width="2.4" fill="#12162a"/>
-  <path d="M760 78 810 125 760 172 710 125Z M760 94 793 125 760 156 727 125Z" fill="none" stroke="url(#portal)" stroke-width="1.7"/>
+  <path class="diamond" d="M760 78 810 125 760 172 710 125Z M760 94 793 125 760 156 727 125Z" fill="none" stroke="url(#portal)" stroke-width="1.7"/>
   <path d="M760 94v62M727 125h66" stroke="#ae96eb" stroke-opacity=".35"/>
-  <circle cx="760" cy="125" r="7" fill="#e1caff"/>
-  <circle cx="635" cy="178" r="4" fill="#ba93ff"/><circle cx="882" cy="77" r="4" fill="#71dfd3"/>
+  <circle class="core" cx="760" cy="125" r="7" fill="#e1caff"/>
+  <g class="static-dot"><circle cx="635" cy="178" r="4" fill="#ba93ff"/><circle cx="882" cy="77" r="4" fill="#71dfd3"/></g>
+  <g transform="translate(760 125) rotate(-23)">
+    <circle class="moving-dot" r="4" fill="#ba93ff">
+      <animateMotion dur="15s" repeatCount="indefinite" path="M160 0 A160 35 0 1 1 -160 0 A160 35 0 1 1 160 0"/>
+    </circle>
+  </g>
+  <g transform="translate(760 125) rotate(29)">
+    <circle class="moving-dot" r="4" fill="#71dfd3">
+      <animateMotion dur="19s" begin="-8s" repeatCount="indefinite" path="M143 0 A143 42 0 1 0 -143 0 A143 42 0 1 0 143 0"/>
+    </circle>
+  </g>
   <g font-family="DejaVu Sans, Arial, sans-serif">
     <text x="44" y="48" font-size="12" font-weight="700" letter-spacing="3.1" fill="#ac96e1">DARKLIE:ZERO / DEVELOPER</text>
     <text x="42" y="119" font-size="58" font-weight="700" letter-spacing="-2" fill="#f3efff">Zero<tspan fill="#b9a1f7">Fantom</tspan></text>
