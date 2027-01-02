@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="t d">
-<title id="t">MysticEgo: real and virtual identity</title><desc id="d">Concept: a person connects through MysticEgo with their virtual avatar and Ether and Chaos; Ego is a separate AI companion.</desc>
+<title id="t">MysticEgo: real and virtual identity</title><style>
+@keyframes flow-pulse {0%,100% {opacity:.55} 50% {opacity:1}}
+.flow-glow {animation:flow-pulse 4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.flow-dot{display:none}.flow-glow{animation:none}}
+</style><desc id="d">Concept: a person connects through MysticEgo with their virtual avatar and Ether and Chaos; Ego is a separate AI companion.</desc>
 <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#151123"/><stop offset="1" stop-color="#0b1321"/></linearGradient><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse"><path d="M1 1L5 3 1 5" fill="none" stroke="#a894e3" stroke-width="1.2"/></marker></defs>
 <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#b)" stroke="#403459"/>
 <g font-family="DejaVu Sans, Arial, sans-serif">
@@ -10,4 +14,4 @@
 <g text-anchor="middle" font-size="12" fill="#c0b5d4"><text x="141" y="108">Devices · life · activity</text><text x="480" y="108">Identity · web · mobile · desktop</text><text x="819" y="108" fill="#a1ddce">Avatar · roles · living world</text></g>
 <rect x="365" y="163" width="230" height="45" rx="9" fill="#22192e" stroke="#916bbd"/><text text-anchor="middle" x="480" y="181" font-size="15" font-weight="700" fill="#f5eaff">Ego</text><text text-anchor="middle" x="480" y="197" font-size="11" fill="#c6b5e3">Independent AI companion</text>
 <text x="24" y="207" font-size="11" fill="#a9a0bb">Target architecture · not a claim of full implementation</text>
-</g></svg>
+</g><circle class="flow-dot" r="3" fill="#d1b3ff" opacity=".95"><animateMotion path="M267 94 L357 94" dur="4.4s" begin="-0.0s" repeatCount="indefinite"/></circle><circle class="flow-dot" r="3" fill="#8adbd1" opacity=".95"><animateMotion path="M357 94 L267 94" dur="5.2s" begin="-0.7s" repeatCount="indefinite"/></circle><circle class="flow-dot" r="3" fill="#8adbd1" opacity=".95"><animateMotion path="M603 94 L693 94" dur="4.4s" begin="-1.4s" repeatCount="indefinite"/></circle><circle class="flow-dot" r="3" fill="#d1b3ff" opacity=".95"><animateMotion path="M693 94 L603 94" dur="5.2s" begin="-2.1s" repeatCount="indefinite"/></circle><circle class="flow-dot" r="3" fill="#d1b3ff" opacity=".95"><animateMotion path="M480 140 L480 158" dur="3.2s" begin="-2.8s" repeatCount="indefinite"/></circle></svg>
